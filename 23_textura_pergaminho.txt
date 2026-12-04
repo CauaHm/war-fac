@@ -1,0 +1,22 @@
+ARTE: ui-pergaminho.png
+================================================================
+Salvar como:  assets/ui-pergaminho.png
+Tamanho:      1024 x 1024 px (quadrado), PNG
+Onde aparece: Fundo de todos os painéis do HUD (recrutar, atacar, menus, janelas). Fica atrás do texto, então precisa ser CLARO e com pouco contraste.
+
+----------------------------------------------------------------
+COPIE TUDO DAQUI PARA BAIXO E COLE NO CHATGPT
+----------------------------------------------------------------
+Gere uma imagem (1024 x 1024 px (quadrado), PNG).
+
+Textura de pergaminho antigo vista de frente, plana, preenchendo a imagem inteira, que se repita sem emendas (seamless/tileable).
+Cor creme-clara (#f6ead0 a #ead6a8), fibras sutis de papel, manchinhas muito leves. Sem dobras fortes, sem bordas queimadas, sem sombras, sem perspectiva, sem nenhum objeto ou texto.
+O texto escuro do jogo vai por cima, então o contraste da textura tem que ser baixo.
+
+ESTILO (igual para todas as artes do jogo):
+Ilustração de jogo mobile no estilo "low-poly estilizado" com acabamento suave, parecido com miniaturas de tabuleiro em 3D.
+Cores vivas e limpas, iluminação de fim de manhã vinda do alto à esquerda, sombras suaves, sem texturas realistas.
+Mundo medieval de fantasia leve e amigável (nada sombrio ou violento), numa ilha de hexágonos cercada por mar azul-turquesa.
+Paleta das casas: Safira = azul #3b82f6 · Rubi = vermelho #ef4452 · Âmbar = laranja-dourado #f2a516 · Ametista = roxo #9b6bff.
+Neutro (terras livres) = bege #cdbf9f. Detalhes em dourado #ffd166 e branco.
+Sem texto, sem letras, sem marca d'água, sem moldura (a não ser que o prompt peça).

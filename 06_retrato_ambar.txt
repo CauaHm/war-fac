@@ -1,0 +1,22 @@
+ARTE: rival-ambar.png
+================================================================
+Salvar como:  assets/rival-ambar.png
+Tamanho:      1024 x 1024 px (quadrado), PNG
+Onde aparece: Retrato do rival Barão Trigo (Casa Âmbar).
+
+----------------------------------------------------------------
+COPIE TUDO DAQUI PARA BAIXO E COLE NO CHATGPT
+----------------------------------------------------------------
+Gere uma imagem (1024 x 1024 px (quadrado), PNG).
+
+Retrato de busto do Barão Trigo, líder da Casa Âmbar. Lema: "Junta tropas e espera a hora certa."
+Homem robusto e paciente, barba farta castanho-clara, gibão laranja-dourado #f2a516, uma espiga de trigo presa no peito, olhar calmo e calculista.
+Personagem estilizado low-poly / 3D suave. Fundo liso em degradê dourado. Rosto centralizado.
+
+ESTILO (igual para todas as artes do jogo):
+Ilustração de jogo mobile no estilo "low-poly estilizado" com acabamento suave, parecido com miniaturas de tabuleiro em 3D.
+Cores vivas e limpas, iluminação de fim de manhã vinda do alto à esquerda, sombras suaves, sem texturas realistas.
+Mundo medieval de fantasia leve e amigável (nada sombrio ou violento), numa ilha de hexágonos cercada por mar azul-turquesa.
+Paleta das casas: Safira = azul #3b82f6 · Rubi = vermelho #ef4452 · Âmbar = laranja-dourado #f2a516 · Ametista = roxo #9b6bff.
+Neutro (terras livres) = bege #cdbf9f. Detalhes em dourado #ffd166 e branco.
+Sem texto, sem letras, sem marca d'água, sem moldura (a não ser que o prompt peça).

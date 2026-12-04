@@ -1,0 +1,23 @@
+ARTE: logo.png
+================================================================
+Salvar como:  assets/logo.png
+Tamanho:      1536 x 640 px (horizontal), PNG com FUNDO TRANSPARENTE
+Onde aparece: Menu inicial, no topo da tela, por cima da ilha 3D.
+
+----------------------------------------------------------------
+COPIE TUDO DAQUI PARA BAIXO E COLE NO CHATGPT
+----------------------------------------------------------------
+Gere uma imagem (1536 x 640 px (horizontal), PNG com FUNDO TRANSPARENTE).
+
+Crie o logotipo do jogo de estratégia "FEUDO". A palavra FEUDO em letras serifadas clássicas e largas (estilo Cinzel/Trajan), brancas com contorno azul-marinho e um leve volume 3D, como letras esculpidas.
+Atrás das letras, um pequeno castelo low-poly de torres azuis e um estandarte tremulando. Um brilho dourado sutil nas bordas.
+Composição horizontal e centralizada, com bastante respiro nas laterais.
+IMPORTANTE: aqui o texto é permitido, só a palavra FEUDO, escrita exatamente assim, com fundo transparente.
+
+ESTILO (igual para todas as artes do jogo):
+Ilustração de jogo mobile no estilo "low-poly estilizado" com acabamento suave, parecido com miniaturas de tabuleiro em 3D.
+Cores vivas e limpas, iluminação de fim de manhã vinda do alto à esquerda, sombras suaves, sem texturas realistas.
+Mundo medieval de fantasia leve e amigável (nada sombrio ou violento), numa ilha de hexágonos cercada por mar azul-turquesa.
+Paleta das casas: Safira = azul #3b82f6 · Rubi = vermelho #ef4452 · Âmbar = laranja-dourado #f2a516 · Ametista = roxo #9b6bff.
+Neutro (terras livres) = bege #cdbf9f. Detalhes em dourado #ffd166 e branco.
+Sem texto, sem letras, sem marca d'água, sem moldura (a não ser que o prompt peça).

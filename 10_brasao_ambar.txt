@@ -1,0 +1,21 @@
+ARTE: crest-ambar.png
+================================================================
+Salvar como:  assets/crest-ambar.png
+Tamanho:      512 x 512 px (quadrado), PNG com FUNDO TRANSPARENTE
+Onde aparece: Brasão da Casa Âmbar: aparece no placar do topo, nos rótulos e nas batalhas, às vezes em tamanho bem pequeno (24 px). Precisa ser legível pequeno.
+
+----------------------------------------------------------------
+COPIE TUDO DAQUI PARA BAIXO E COLE NO CHATGPT
+----------------------------------------------------------------
+Gere uma imagem (512 x 512 px (quadrado), PNG com FUNDO TRANSPARENTE).
+
+Brasão heráldico em forma de escudo para a Casa Âmbar. Escudo laranja-dourado #f2a516 com borda branca grossa e brilho suave no topo, e no centro o símbolo: um sol de oito raios, em branco/dourado.
+Formas simples e chapadas, alto contraste, sem detalhes finos, para funcionar como ícone minúsculo. Leve volume 3D e sombra curta embaixo. Fundo transparente.
+
+ESTILO (igual para todas as artes do jogo):
+Ilustração de jogo mobile no estilo "low-poly estilizado" com acabamento suave, parecido com miniaturas de tabuleiro em 3D.
+Cores vivas e limpas, iluminação de fim de manhã vinda do alto à esquerda, sombras suaves, sem texturas realistas.
+Mundo medieval de fantasia leve e amigável (nada sombrio ou violento), numa ilha de hexágonos cercada por mar azul-turquesa.
+Paleta das casas: Safira = azul #3b82f6 · Rubi = vermelho #ef4452 · Âmbar = laranja-dourado #f2a516 · Ametista = roxo #9b6bff.
+Neutro (terras livres) = bege #cdbf9f. Detalhes em dourado #ffd166 e branco.
+Sem texto, sem letras, sem marca d'água, sem moldura (a não ser que o prompt peça).

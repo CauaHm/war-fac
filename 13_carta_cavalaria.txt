@@ -1,0 +1,21 @@
+ARTE: card-cavalaria.png
+================================================================
+Salvar como:  assets/card-cavalaria.png
+Tamanho:      768 x 1024 px (3:4, vertical), PNG
+Onde aparece: Carta "Cavalaria" na mão do jogador (painel de recrutamento). Aparece pequena (30 x 40 px), então o desenho central tem que ser grande e simples.
+
+----------------------------------------------------------------
+COPIE TUDO DAQUI PARA BAIXO E COLE NO CHATGPT
+----------------------------------------------------------------
+Gere uma imagem (768 x 1024 px (3:4, vertical), PNG).
+
+Arte de carta de jogo medieval, vertical, para a carta "Cavalaria". No centro, bem grande: um cavaleiro a cavalo empinando, em estilo low-poly / 3D suave.
+Fundo da carta em degradê vermelho com moldura dourada fina e cantos arredondados. Sem texto. O símbolo deve ocupar cerca de 70% da carta.
+
+ESTILO (igual para todas as artes do jogo):
+Ilustração de jogo mobile no estilo "low-poly estilizado" com acabamento suave, parecido com miniaturas de tabuleiro em 3D.
+Cores vivas e limpas, iluminação de fim de manhã vinda do alto à esquerda, sombras suaves, sem texturas realistas.
+Mundo medieval de fantasia leve e amigável (nada sombrio ou violento), numa ilha de hexágonos cercada por mar azul-turquesa.
+Paleta das casas: Safira = azul #3b82f6 · Rubi = vermelho #ef4452 · Âmbar = laranja-dourado #f2a516 · Ametista = roxo #9b6bff.
+Neutro (terras livres) = bege #cdbf9f. Detalhes em dourado #ffd166 e branco.
+Sem texto, sem letras, sem marca d'água, sem moldura (a não ser que o prompt peça).

@@ -1,0 +1,76 @@
+PROMPTS DE ARTE DO FEUDO: COMO USAR
+================================================================
+
+Cada arquivo .txt desta pasta é UMA imagem do jogo. O jogo já funciona sem
+nenhuma delas (usa desenhos simples no lugar). Cada imagem que você adicionar
+substitui o desenho correspondente, automaticamente.
+
+PASSO A PASSO
+1. Abra o ChatGPT (com geração de imagens).
+2. Recomendado: cole primeiro o texto do bloco "CONVERSA DE ESTILO" abaixo,
+   para o ChatGPT entender o visual do jogo inteiro. Use a MESMA conversa
+   para gerar todas as imagens, assim elas ficam combinando.
+3. Abra um arquivo, por exemplo 05_retrato_rubi.txt, copie tudo a partir de
+   "COPIE TUDO DAQUI PARA BAIXO" e cole no ChatGPT.
+4. Baixe a imagem e salve na pasta  assets/  do repositório, com o nome
+   EXATO indicado em "Salvar como" (ex.: assets/rival-rubi.png).
+   Pode ser .png, .jpg ou .webp, mas o nome antes do ponto tem que ser igual.
+5. Rode  node build.mjs  (ou faça o push no GitHub, que o site é montado
+   sozinho) e a imagem aparece no jogo.
+
+DICAS
+- Brasões, logo e ícone ficam melhores com FUNDO TRANSPARENTE. Se o ChatGPT
+  entregar com fundo, peça: "refaça com fundo transparente, PNG".
+- Se uma imagem sair com texto ou letras indesejadas, peça: "sem nenhum texto".
+- Imagens grandes deixam o site lento. Se passar de ~500 KB, converta para
+  .webp (ex.: squoosh.app), mantendo o mesmo nome.
+- Ordem sugerida (do maior impacto ao menor): 23-24 texturas do HUD,
+  01 logo, 04-07 retratos, 08-11 brasões, 02-03 vitória/derrota,
+  12-15 cartas, 16-20 eventos, 21-22.
+
+LISTA DE ARQUIVOS → ONDE SALVAR
+  01_logo.................. assets/logo.png
+  02_vitoria............... assets/victory.png
+  03_derrota............... assets/defeat.png
+  04_retrato_jogador....... assets/player.png
+  05_retrato_rubi.......... assets/rival-rubi.png
+  06_retrato_ambar......... assets/rival-ambar.png
+  07_retrato_ametista...... assets/rival-ametista.png
+  08_brasao_safira......... assets/crest-safira.png
+  09_brasao_rubi........... assets/crest-rubi.png
+  10_brasao_ambar.......... assets/crest-ambar.png
+  11_brasao_ametista....... assets/crest-ametista.png
+  12_carta_infantaria...... assets/card-infantaria.png
+  13_carta_cavalaria....... assets/card-cavalaria.png
+  14_carta_artilharia...... assets/card-artilharia.png
+  15_carta_coringa......... assets/card-coringa.png
+  16_evento_colheita....... assets/evento-colheita.png
+  17_evento_neblina........ assets/evento-neblina.png
+  18_evento_ventos......... assets/evento-ventos.png
+  19_evento_feira.......... assets/evento-feira.png
+  20_evento_peste.......... assets/evento-peste.png
+  21_icone_app............. assets/icon.png   (já existe um provisório)
+  22_imagem_compartilhar... assets/share.png  (já existe um provisório)
+  23_textura_pergaminho.... assets/ui-pergaminho.png  (fundo dos painéis)
+  24_textura_madeira....... assets/ui-madeira.png     (faixa do topo)
+
+O cenário 3D (ilha, castelos, árvores, peões) é gerado por código, não
+por imagens. Por isso não tem prompt para ele: o ChatGPT gera imagens,
+não modelos 3D. Para mudar o tabuleiro (cores, formas, iluminação), peça
+para o Claude mexer no código (src/app.js).
+
+================================================================
+CONVERSA DE ESTILO (cole uma vez, no começo da conversa)
+================================================================
+Vou te pedir várias imagens para o meu jogo de estratégia por turnos chamado
+FEUDO. É um jogo de conquista de territórios, tipo War, numa ilha medieval de
+hexágonos, com visual 3D low-poly fofo e colorido (tipo miniaturas de
+tabuleiro). Existem 4 casas nobres:
+- Casa Safira (azul #3b82f6), a do jogador.
+- Casa Rubi (vermelho #ef4452), da Duquesa Brasa, agressiva.
+- Casa Âmbar (laranja-dourado #f2a516), do Barão Trigo, paciente.
+- Casa Ametista (roxo #9b6bff), da Rainha Névoa, calculista.
+Todas as imagens devem ter o MESMO estilo: low-poly estilizado com acabamento
+suave, cores vivas, luz de manhã vinda do alto à esquerda, sombras suaves,
+clima amigável (nada sombrio nem violento) e sem texto, a não ser quando eu
+pedir. Responda "ok" e espere meus pedidos, um de cada vez.

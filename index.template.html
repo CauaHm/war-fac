@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#7cc6ee" />
+    <title>Feudo — estratégia de conquista</title>
+    <meta name="description" content="Feudo: jogo de estratégia por turnos em 3D. Conquiste a ilha, um castelo de cada vez." />
+    <meta property="og:title" content="Feudo" />
+    <meta property="og:description" content="Jogo de estratégia por turnos em 3D. Conquiste a ilha, um castelo de cada vez." />
+    <meta property="og:image" content="assets/share.png" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="apple-touch-icon" href="assets/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>/*__STYLE__*/</style>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene"></canvas>
+      <div id="labels"></div>
+      <div id="ui"></div>
+      <div id="fade"></div>
+    </div>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <linearGradient id="crest-shine" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#fff" stop-opacity=".6" />
+          <stop offset=".55" stop-color="#fff" stop-opacity="0" />
+        </linearGradient>
+      </defs>
+    </svg>
+    <script type="module" src="game.js"></script>
+  </body>
+</html>

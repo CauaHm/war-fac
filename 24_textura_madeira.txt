@@ -1,0 +1,22 @@
+ARTE: ui-madeira.png
+================================================================
+Salvar como:  assets/ui-madeira.png
+Tamanho:      1024 x 512 px (horizontal), PNG
+Onde aparece: Fundo da faixa do topo (rodada, casas, ouro) e dos botões redondos do menu. Texto claro vai por cima, então precisa ser ESCURO.
+
+----------------------------------------------------------------
+COPIE TUDO DAQUI PARA BAIXO E COLE NO CHATGPT
+----------------------------------------------------------------
+Gere uma imagem (1024 x 512 px (horizontal), PNG).
+
+Textura de tábuas de madeira escura envernizada, vista de frente, plana, preenchendo a imagem inteira, que se repita sem emendas na horizontal (seamless/tileable).
+Marrom-escuro avermelhado (#6e4527 a #4a2c17), veios horizontais suaves. Sem pregos, sem objetos, sem texto, sem perspectiva, sem sombras fortes.
+Texto claro e dourado vai por cima, então ela precisa ser escura e uniforme.
+
+ESTILO (igual para todas as artes do jogo):
+Ilustração de jogo mobile no estilo "low-poly estilizado" com acabamento suave, parecido com miniaturas de tabuleiro em 3D.
+Cores vivas e limpas, iluminação de fim de manhã vinda do alto à esquerda, sombras suaves, sem texturas realistas.
+Mundo medieval de fantasia leve e amigável (nada sombrio ou violento), numa ilha de hexágonos cercada por mar azul-turquesa.
+Paleta das casas: Safira = azul #3b82f6 · Rubi = vermelho #ef4452 · Âmbar = laranja-dourado #f2a516 · Ametista = roxo #9b6bff.
+Neutro (terras livres) = bege #cdbf9f. Detalhes em dourado #ffd166 e branco.
+Sem texto, sem letras, sem marca d'água, sem moldura (a não ser que o prompt peça).
